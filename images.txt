@@ -27,7 +27,7 @@
 registry.k8s.io/metrics-server/metrics-server:v0.9.0
 
 #k3s组件镜像
-docker.io/rancher/mirrored-k3s:v1.37.2-k3s1
+docker.io/rancher/mirrored-k3s:v1.37.2+k3s1
 
 # 其他常用组件（如 metrics-server 等，按需添加）
 #registry.k8s.io/metrics-server/metrics-server:v0.7.1
